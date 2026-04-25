@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Priyaa ❤️</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Comic Sans MS', cursive;
+        background: linear-gradient(to right, #ff9a9e, #fad0c4);
+        text-align: center;
+        color: #fff;
+    }
+
+    .container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 40px;
+        animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+        from { text-shadow: 0 0 10px #fff; }
+        to { text-shadow: 0 0 25px #ff4d6d; }
+    }
+
+    .heart {
+        font-size: 30px;
+        animation: beat 1s infinite;
+    }
+
+    @keyframes beat {
+        0% { transform: scale(1); }
+        50% { transform: scale(1.2); }
+        100% { transform: scale(1); }
+    }
+
+    button {
+        padding: 10px 20px;
+        font-size: 18px;
+        background: #ff4d6d;
+        border: none;
+        color: white;
+        border-radius: 20px;
+        cursor: pointer;
+        margin-top: 20px;
+    }
+
+    .hidden {
+        display: none;
+        margin-top: 20px;
+        font-size: 20px;
+    }
+
+    img {
+        width: 250px;
+        border-radius: 20px;
+        margin-top: 15px;
+    }
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Happy Birthday Priyaa 🎂❤️</h1>
+
+    <p class="heart">💖 From your Kunnuu 💖</p>
+
+    <p>
+        My cute baby Priyaa 🥺💕<br><br>
+        Tu meri life ka sabse beautiful part hai ❤️<br>
+        Tera smile mera full day happy bana deta hai 😊<br><br>
+        I love you sooo muchhh 💖✨
+    </p>
+
+    <!-- Replace with your image -->
+    <img src="your-photo.jpg" alt="Our Memory">
+
+    <br>
+
+    <button onclick="showMessage()">Click for Surprise 🎁</button>
+
+    <div id="surprise" class="hidden">
+        💌 Priyaa, tu sirf meri girlfriend nahi hai,<br>
+        tu meri happiness, meri jaan, meri duniya hai 💕<br><br>
+        Forever yours,<br>
+        ❤️ Kunnuu ❤️
+    </div>
+
+</div>
+
+<script>
+function showMessage() {
+    document.getElementById("surprise").style.display = "block";
+}
+</script>
+
+</body>
+</html>
